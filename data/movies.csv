@@ -1,0 +1,76 @@
+id,title,overview,genre,image,rating,release_date,trailer_id
+1,Inception,A skilled thief enters dreams.,Thriller,inception.jpg,9.0,2010-07-16,YoHD9XEInc0
+2,RRR,A fictional story about two legendary Indian revolutionaries and their journey away from home.,Action,rrr.jpg,8.8,2022-03-25,GY4BgdUSpbE
+3,KGF 2,Rocky consolidates his power in the Kolar Gold Fields while facing powerful enemies.,Action,kgf_2.jpg,9.2,2022-04-14,Qah9sSIXJqk
+4,3 Idiots,Three friends navigate college life while questioning the traditional education system.,Comedy,3_idiots.jpg,8.4,2009-12-25,K0eDlFX9GMc
+5,12th Fail,A real-life story of a student who overcomes failure to clear the UPSC exam.,Drama,12th_fail.jpg,8.9,2023-10-27,WeMJo701mvQ
+6,A Wednesday,A common man challenges the police system while exposing corruption.,Suspense,a_wednesday.jpg,8.1,2008-09-05,dhQ7w6Y6M4I
+7,Bahubali 2,Amarendra Baahubali fights for justice and the throne of Mahishmati.,Action,bahubali_2.jpg,8.2,2017-04-28,G62HrubdD6o
+8,Dangal,A former wrestler trains his daughters to become world-class wrestlers.,Drama,dangal.jpg,8.8,2016-12-23,x_7YlGv9u1g
+9,Dhurandhar,"A gripping tale of power, revenge and survival.",Thriller,dhurandhar.jpg,5.8,2024-01-01,UNKNOWN
+10,Saiyaara,"A romantic journey of love, loss and destiny.",Romance,saiyaara.jpg,7.2,2023-01-01,UNKNOWN
+11,Stranger Things,A group of kids uncover supernatural mysteries in their small town.,Science Fiction,strangers_things.jpg,8.7,2016-07-15,b9EkMc79ZSU
+12,The Godfather,The aging patriarch of an organized crime dynasty transfers control to his reluctant son.,Crime,the_godfather.jpg,9.2,1972-03-24,sY1S34973zA
+13,Mann,"A romantic drama about love, separation and reunion.",Romance,mann.jpg,7.0,1999-07-09,UNKNOWN
+14,Drishyam,A man uses his intelligence to protect his family from the law.,Thriller,drishyam.jpg,8.3,2015-07-31,AuuX2j14NBg
+15,Roar,A wildlife photographer battles survival in a dangerous forest.,Adventure,roar.jpg,5.9,2022-04-15,UNKNOWN
+16,Dilwale Dulhania Le Jayenge,A romantic love story of Rahul and Simran.,Comedy,dilwale.jpg,9.5,2001-08-02,oIZ4U21DRlM
+17,Hera Pheri,Two tenants get trapped in a series of hilarious misunderstandings.,Comedy,hera_pheri.jpg,8.8,2000-03-31,UNKNOWN
+18,Munna Bhai MBBS,A gangster learns the value of compassion after enrolling in medical college.,Comedy,munna_bhai.jpg,8.9,2003-12-19,UNKNOWN
+19,Kahaani,A pregnant woman searches for her missing husband in Kolkata.,Suspense,kahaani.jpg,8.6,2012-03-09,UNKNOWN
+20,Ratsasan,A police officer hunts a ruthless serial killer.,Suspense,ratsasan.jpg,8.8,2018-10-05,UNKNOWN
+21,Tumbbad,A mythological horror story about greed and legacy.,Horror,tumbbad.jpg,8.5,2018-10-12,UNKNOWN
+22,Stree,A small town is haunted by a mysterious spirit.,Horror,stree.jpg,8.2,2018-08-31,UNKNOWN
+23,Bhool Bhulaiyaa,Doctors uncover secrets behind supernatural occurrences.,Horror,bhool_bhulaiyaa.jpg,8.0,2007-10-12,UNKNOWN
+24,PK,A satirical comedy-drama about an alien questioning religious beliefs on Earth.,Comedy,pk.jpg,8.1,2014-12-19,SOXWc32k4zA
+25,Lagaan,Villagers challenge British officers to a cricket match to escape oppressive taxes.,Drama,lagaan.jpg,8.1,2001-06-15,8Bto1c9V9ZQ
+26,Mother India,A strong woman struggles against poverty to raise her sons with moral values.,Drama,mother_india.jpg,8.2,1957-02-13,UNKNOWN
+27,Chak De India,A former hockey player coaches the Indian women's hockey team to victory.,Drama,chak_de_india.jpg,8.2,2007-08-10,6a0-dSMWm5g
+28,Taare Zameen Par,A dyslexic child discovers his true potential with help from an art teacher.,Drama,taare_zameen_par.jpg,8.4,2007-12-21,hfsF0a9mA6o
+29,Queen,A young woman discovers independence after going on her honeymoon alone.,Comedy,queen.jpg,8.2,2014-03-07,KGC6vl3lzf0
+30,English Vinglish,A housewife gains confidence by learning English during a trip abroad.,Drama,english_vinglish.jpg,7.8,2012-10-05,wz6VvN5F48k
+31,Harry Potter and the Philosopher's Stone,A young boy discovers he is a wizard and attends Hogwarts.,Fantasy,harry_potter_1.jpg,7.6,2001-11-16,VyHV0BRtdxo
+32,Harry Potter and the Chamber of Secrets,Harry returns to Hogwarts where a dark force threatens students.,Fantasy,harry_potter_2.jpg,7.4,2002-11-15,1bq0qff4iF8
+33,Harry Potter and the Prisoner of Azkaban,Harry faces the truth about his past as a dangerous prisoner escapes.,Fantasy,harry_potter_3.jpg,7.9,2004-06-04,lAxgztbYDbs
+34,Talvar,An intense investigation into a double murder case with conflicting perspectives.,Suspense,talvar.jpg,8.2,2015-10-02,DTJQf6pF6JU
+35,Andhadhun,A blind pianist becomes unintentionally involved in a series of murders.,Suspense,andhadhun.jpg,8.4,2018-10-05,2iVYI99VGaw
+36,Ugly,A dark thriller about a missing child exposing human greed and cruelty.,Suspense,ugly.jpg,8.1,2013-12-26,UNKNOWN
+37,Special 26,Con artists pose as CBI officers to execute high-profile heists.,Suspense,special_26.jpg,8.0,2013-02-08,rGd1Y4hUu0k
+38,Drishyam 2,A man uses clever tactics to protect his family as the case reopens.,Suspense,drishyam_2.jpg,8.3,2022-11-18,cxA9j2f3dZM
+39,Badla,A woman seeks justice with the help of a sharp lawyer after being accused of murder.,Suspense,badla.jpg,7.9,2019-03-08,7vY0Xn7s1bQ
+40,Ittefaq,Two conflicting versions of a murder emerge during a single night investigation.,Suspense,ittefaq.jpg,7.4,2017-11-03,TlWw0Pj8sYc
+41,Detective Byomkesh Bakshy,A detective investigates a mysterious case in pre-independence Kolkata.,Suspense,byomkesh_bakshy.jpg,7.6,2015-04-03,UNKNOWN
+42,Kaun,A woman is trapped in her house with a stranger during a stormy night.,Suspense,kaun.jpg,7.8,1999-02-26,UNKNOWN
+43,Se7en,Two detectives hunt a serial killer who uses the seven deadly sins as motives.,Thriller,seven.jpg,8.6,1995-09-22,znmZoVkCjpI
+44,Gone Girl,A man becomes the prime suspect when his wife mysteriously disappears.,Thriller,gone_girl.jpg,8.1,2014-10-03,2-_-1nJf8Vg
+45,Shutter Island,A U.S. Marshal investigates the disappearance of a patient from a mental asylum.,Thriller,shutter_island.jpg,8.2,2010-02-19,5iaYLCiq5RM
+46,Prisoners,A father takes desperate measures when his daughter goes missing.,Thriller,prisoners.jpg,8.1,2013-09-20,bpXfcTF6iVk
+47,Don,A criminal mastermind is hunted by the police while plotting his next move.,Thriller,don_2006.jpg,7.2,2006-10-20,4yO-q5l1f3E
+48,Raazi,A spy marries into a rival family to gather intelligence during wartime.,Thriller,raazi.jpg,7.7,2018-05-11,YjMSttRJrhA
+49,Kahaani 2,A woman with a troubled past is accused of kidnapping a child.,Thriller,kahaani_2.jpg,6.6,2016-12-02,UNKNOWN
+50,Ek Villain,A man seeks revenge against a ruthless serial killer.,Thriller,ek_villain.jpg,6.6,2014-06-27,ru6e2f8P2-M
+51,Table No. 21,A couple is trapped in a deadly psychological game.,Thriller,table_no_21.jpg,6.5,2013-01-04,UNKNOWN
+52,Wazir,A chess grandmaster and an ATS officer team up to uncover a conspiracy.,Thriller,wazir.jpg,7.1,2016-01-08,gfDps1J7J6E
+53,Khakee,Police officers chase a deadly terrorist across multiple cities.,Thriller,khakee.jpg,7.4,2004-01-23,UNKNOWN
+54,Welcome,Two criminals get caught in a hilarious web of mistaken identities.,Comedy,welcome.jpg,7.1,2007-12-21,UNKNOWN
+56,Golmaal Fun Unlimited,Four friends create chaos while trying to survive a lie.,Comedy,golmaal_1.jpg,7.4,2006-07-14,UNKNOWN
+57,Golmaal Returns,A comedy of errors revolving around suspicion and misunderstandings.,Comedy,golmaal_returns.jpg,6.0,2008-10-29,UNKNOWN
+58,Housefull,A man pretends to be someone else to win love.,Comedy,housefull.jpg,5.9,2010-04-30,UNKNOWN
+59,Housefull 2,Four men pretend to be someone else to marry their lovers.,Comedy,housefull_2.jpg,5.4,2012-04-05,UNKNOWN
+60,De Dana Dan,Two servants kidnap a dog hoping to get rich.,Comedy,de_dana_dan.jpg,5.7,2009-11-27,UNKNOWN
+61,OMG Oh My God,A shopkeeper sues God after losing his shop in an earthquake.,Comedy,omg.jpg,8.1,2012-09-28,UNKNOWN
+62,Andaz Apna Apna,Two lovable losers compete to marry a rich woman.,Comedy,andaz_apna_apna.jpg,8.1,1994-11-04,UNKNOWN
+63,Bhoot,A newly married couple experiences terrifying supernatural events in their apartment.,Horror,bhoot.jpg,6.8,2003-05-30,UNKNOWN
+64,The Babadook,A mother and son are haunted by a sinister storybook creature.,Horror,the_babadook.jpg,6.8,2014-11-28,UNKNOWN
+65,1920,A newlywed couple faces terrifying supernatural forces in an abandoned mansion.,Horror,1920.jpg,6.4,2008-09-12,UNKNOWN
+66,Pari,A man shelters a mysterious woman who may not be human.,Horror,pari.jpg,6.6,2018-02-23,UNKNOWN
+67,Pizza,A pizza delivery boy encounters paranormal activity during a late-night delivery.,Horror,pizza.jpg,7.1,2014-07-18,UNKNOWN
+69,The Conjuring 2,Investigators travel to England to confront a powerful demonic entity.,Horror,conjuring_2.jpg,7.3,2016-06-10,VFsmuRPClr4
+70,Annabelle,A possessed doll unleashes terror on a young couple.,Horror,annabelle.jpg,5.4,2014-10-03,paFgQNPGlsg
+71,Insidious,A family fights to save their son from malevolent spirits.,Horror,insidious.jpg,6.8,2011-04-01,zuZnRUcoWos
+72,Sinister,A true-crime writer discovers horrifying home videos.,Horror,sinister.jpg,6.8,2012-10-12,13GlfFk3zqQ
+73,Hereditary,A family unravels after the death of their secretive grandmother.,Horror,hereditary.jpg,7.3,2018-06-08,V6wWKNij_1M
+74,The Ring,A cursed videotape causes the death of anyone who watches it.,Horror,the_ring.jpg,7.1,2002-10-18,UNKNOWN
+75,IT,A group of kids face an evil entity that preys on fear.,Horror,it_2017.jpg,7.3,2017-09-08,xKJmEC5ieOk
+76,IT Chapter Two,The Losers Club reunites to defeat the evil entity once and for all.,Horror,it_2.jpg,6.5,2019-09-06,zqUopiAYdRg
+77,Evil Dead Rise,A demonic force unleashes chaos on a family trapped in an apartment.,Horror,evil_dead_rise.jpg,6.6,2023-04-21,smTK_AeAPHs

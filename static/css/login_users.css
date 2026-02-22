@@ -1,0 +1,54 @@
+body {
+    background: radial-gradient(circle at top, #020617, #020617);
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+    margin: 0;
+}
+
+.login-users-container {
+    width: 70%;
+    margin: 60px auto;
+    background: rgba(30, 41, 59, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 45px rgba(99, 102, 241, 0.35);
+}
+
+.login-users-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: rgba(99, 102, 241, 0.25);
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    background: rgba(30, 41, 59, 0.8);
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+tr:hover td {
+    background: rgba(99, 102, 241, 0.18);
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+.empty {
+    text-align: center;
+    color: #94a3b8;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Watch History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/watch_history.css') }}">
+</head>
+
+<body>
+
+<div class="history-container">
+    <h2>📺 User Watch History</h2>
+
+    {% if user_history %}
+        {% for user_id, data in user_history.items() %}
+            <div class="user-card">
+                <h3>👤 {{ data.username }} (ID: {{ user_id }})</h3>
+
+                <ul>
+                    {% for record in data.records %}
+                        <li>
+                            🎬 <strong>{{ record.movie }}</strong>
+                            <span>{{ utc_to_ist(record.time).strftime('%d %b %Y, %I:%M %p') }}
+</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p class="empty">No watch activity found</p>
+    {% endif %}
+
+    <a href="/admin/dashboard" class="back-link">← Back</a>
+</div>
+
+</body>
+</html>

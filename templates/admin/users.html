@@ -1,0 +1,29 @@
+
+{% extends "admin/base_admin.html" %}
+
+{% block content %}
+
+<div class="admin-page">
+
+    <h2 class="admin-page-title">
+        👤 All Users
+    </h2>
+
+    <div class="admin-card">
+        <ul class="user-list">
+            {% for user in users %}
+            <li class="user-item">
+                <span class="user-icon">👤</span>
+                <span class="username">{{ user.username }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a href="{{ url_for('admin_dashboard') }}" class="back-link">
+        ← Back to Dashboard
+    </a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<h2 class="page-title">🗑️ Deleted Users</h2>
+
+{% for a in activities %}
+<div class="activity-card danger">
+  <h3>{{ a.action }}</h3>
+  <p>{{ a.description }}</p>
+  <span>{{ a.created_at.strftime("%d %b %Y • %I:%M %p") }}</span>
+</div>
+{% endfor %}
+
+{% endblock %}

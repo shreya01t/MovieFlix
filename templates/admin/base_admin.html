@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<header class="admin-header">
+  <div class="admin-title">👑 Admin</div>
+
+  <nav class="admin-nav">
+    <a href="{{ url_for('admin_dashboard') }}">Dashboard</a>
+    <a href="{{ url_for('admin_movies') }}">Movies</a>
+    <a href="{{ url_for('admin_login_users') }}">Users</a>
+
+    <div class="admin-menu" id="adminMenu">
+      <!-- <button class="admin-btn" onclick="toggleAdminMenu()">Admin ▼</button> -->
+
+      <!-- <div class="admin-dropdown" id="adminDropdown">
+        <a href="{{ url_for('admin_profile') }}">Profile</a>
+        <a href="{{ url_for('admin_change_password') }}">Change Password</a>
+        <a href="{{ url_for('logout') }}" class="danger">Logout</a>
+      </div> -->
+      <div class="admin-dropdown-wrapper">
+  <span class="admin-trigger">
+    Admin 
+  </span>
+
+  <div class="dropdown-menu admin-dropdown">
+    <div class="admin-id">
+      👤 {{ current_user.username }}
+    </div>
+
+    <div class="dropdown-divider"></div>
+
+    <a href="{{ url_for('logout') }}" class="logout-btn">
+      🚪 Logout
+    </a>
+  </div>
+</div>
+
+  </nav>
+</header>
+
+
+
+ <main class="admin-main">
+    {% block content %}{% endblock %}
+  </main>
+
+
+<script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>
+

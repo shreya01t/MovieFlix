@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Most Watched Movies</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/most_watched_chart.css') }}">
+</head>
+
+<body>
+
+<div class="chart-box">
+    <h2>🎬 Top 10 Most Watched Movies</h2>
+
+   <div class="chart-container">
+    <canvas id="movieChart"></canvas>
+</div>
+
+
+    <a href="/admin/dashboard" class="back-link">← Back</a>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const canvas = document.getElementById("movieChart");
+    if (!canvas) {
+        console.error("Canvas not found");
+        return;
+    }
+
+    const ctx = canvas.getContext("2d");
+
+    const labels = {{ labels | tojson | safe }};
+    const values = {{ values | tojson | safe }};
+
+    console.log("Labels:", labels);
+    console.log("Values:", values);
+
+   if (labels.length === 0 || values.length === 0) {
+    document.querySelector(".chart-container").innerHTML =
+        "<p style='text-align:center;color:#a78bfa;'>No watch activity yet</p>";
+    return;
+}
+
+    new Chart(ctx, {
+        type: "pie",
+        data: {
+            labels: labels,
+            datasets: [{
+                data: values,
+                backgroundColor: [
+                    "#6366f1", "#22c55e", "#f97316",
+                    "#ef4444", "#14b8a6", "#eab308",
+                    "#a855f7", "#ec4899", "#38bdf8", "#84cc16"
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,   // ⭐ REQUIRED ⭐
+            plugins: {
+                legend: {
+                    position: "bottom",
+                    labels: {
+                        color: "white"
+                    }
+                }
+            }
+        }
+    });
+
+});
+</script>
+
+
+
+</body>
+</html>
+

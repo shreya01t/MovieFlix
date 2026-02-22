@@ -1,0 +1,200 @@
+
+
+{% extends 'user/base.html' %}
+
+{% block content %}
+
+<!-- ================= TRENDING MOVIES ================= -->
+
+<!-- 🔥 Trending Movies -->
+<h2 class="section-title">🔥 Trending Movies</h2>
+
+<div class="movie-row-wrapper">
+  <div class="movie-row auto-scroll" id="trendingRow">
+
+    <!-- {% for movie in trending %}
+      <div class="movie-card">
+        <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+        <p>{{ movie.title }}</p>
+      </div>
+    {% endfor %} -->
+    {% for movie in trending %}
+<div class="movie-card">
+  <a href="{{ url_for('movie_details', title=movie.title) }}">
+    <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+  </a>
+  <p>{{ movie.title }}</p>
+</div>
+{% endfor %}
+
+
+  </div>
+</div>
+
+
+<!-- ================= TOP RATED MOVIES ================= -->
+
+<h2>⭐ Top Rated Movies</h2>
+
+<div class="movie-row">
+  {% for movie in top_rated %}
+  <div class="movie-card">
+    <a href="{{ url_for('movie_details', title=movie.title) }}">
+      <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+    </a>
+    <p>{{ movie.title }}</p>
+    <small>⭐ {{ movie.rating }}</small>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- ================= COMEDY MOVIES ================= -->
+<h2 class="section-title" id="comedy">😂 Comedy Movies</h2>
+
+<div class="movie-row-wrapper">
+  <div class="movie-row auto-scroll" id="comedyRow">
+
+    {% for movie in comedy_movies %}
+      <div class="movie-card">
+        <a href="{{ url_for('movie_details', title=movie.title) }}">
+          <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+        </a>
+        <p>{{ movie.title }}</p>
+      </div>
+    {% endfor %}
+
+  </div>
+</div>
+
+
+
+<!-- ================= THRILLER MOVIES ================= -->
+<h2 class="section-title" id="thriller">🔪 Thriller Movies</h2>
+
+<div class="movie-row-wrapper">
+  <div class="movie-row auto-scroll" id="thrillerRow">
+
+    {% for movie in thriller_movies %}
+      <div class="movie-card">
+        <a href="{{ url_for('movie_details', title=movie.title) }}">
+          <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+        </a>
+        <p>{{ movie.title }}</p>
+      </div>
+    {% endfor %}
+
+  </div>
+</div>
+
+
+
+<!-- ================= SUSPENSE MOVIES ================= -->
+<h2 class="section-title" id="suspense">🕵️ Suspense Movies</h2>
+
+<div class="movie-row-wrapper">
+  <div class="movie-row auto-scroll" id="suspenseRow">
+
+    {% for movie in suspense_movies %}
+      <div class="movie-card">
+        <a href="{{ url_for('movie_details', title=movie.title) }}">
+          <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+        </a>
+        <p>{{ movie.title }}</p>
+      </div>
+    {% endfor %}
+
+  </div>
+</div>
+
+
+
+<!-- ================= HORROR MOVIES ================= -->
+<h2 class="section-title" id="horror">👻 Horror Movies</h2>
+
+<div class="movie-row-wrapper">
+  <div class="movie-row auto-scroll" id="horrorRow">
+
+    {% for movie in horror_movies %}
+      <div class="movie-card">
+        <a href="{{ url_for('movie_details', title=movie.title) }}">
+          <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+        </a>
+        <p>{{ movie.title }}</p>
+      </div>
+    {% endfor %}
+
+  </div>
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- Brand / About -->
+    <div class="footer-section">
+      <h3>🎬 MovieRecommender</h3>
+      <p>
+        A smart movie recommendation chatbot that helps you discover
+        trending, top-rated, and genre-based movies tailored to your taste.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/home">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="#">Trending Movies</a></li>
+        <li><a href="#">Top Rated</a></li>
+      </ul>
+    </div>
+
+    <!-- Movie Categories -->
+    <div class="footer-section">
+  <h4>Genres</h4>
+  <ul class="footer-genres">
+    <li><a href="#comedy" data-section="comedy">Comedy</a></li>
+    <li><a href="#thriller" data-section="thriller">Thriller</a></li>
+    <li><a href="#suspense" data-section="suspense">Suspense</a></li>
+    <li><a href="#horror" data-section="horror">Horror</a></li>
+    <li><a href="#action" data-section="action">Action</a></li>
+  </ul>
+</div>
+
+
+
+    <!-- Support & Legal -->
+    <div class="footer-section">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2026 MovieRecommender. All rights reserved.</p>
+
+    <div class="social-links">
+      <a href="#">🌐</a>
+      <a href="#">📘</a>
+      <a href="#">📸</a>
+      <a href="#">🐦</a>
+    </div>
+  </div>
+
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/auto_scroll.js') }}"></script>
+
+
+{% endblock %}

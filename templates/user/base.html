@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🎬 MovieRecommender</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/netflix.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/movie.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chatbot.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">🎬 MovieRecommender</div>
+
+    <form action="{{ url_for('search') }}" method="get" class="search-box">
+        <input type="text" name="q" placeholder="Search movies..." required>
+        <button type="submit">🔍</button>
+    </form>
+
+    <nav class="nav-links">
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+     <a href="{{ url_for('chatbot.chatbot_page') }}">🤖</a>
+
+
+        {% if current_user.is_authenticated %}
+            <a href="{{ url_for('logout') }}">Logout</a>
+        {% else %}
+            <a href="{{ url_for('login') }}">Login</a>
+            <a href="{{ url_for('signup') }}">Sign Up</a>
+        {% endif %}
+    </nav>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+</body>
+</html>

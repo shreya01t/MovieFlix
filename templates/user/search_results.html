@@ -1,0 +1,22 @@
+{% extends "user/base.html" %}
+
+{% block content %}
+
+<h2 style="color:white; padding:20px;">
+  Search results for "{{ query }}"
+</h2>
+
+<div class="movie-row">
+{% for movie in results %}
+  <div class="movie-card">
+    <img src="{{ url_for('static', filename='images/movies/' + movie.image) }}">
+    <p>{{ movie.title }}</p>
+  </div>
+{% endfor %}
+</div>
+
+{% if results|length == 0 %}
+<p style="color:white; padding:20px;">No movies found.</p>
+{% endif %}
+
+{% endblock %}

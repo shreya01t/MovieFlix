@@ -1,0 +1,27 @@
+{% extends "admin/base_admin.html" %}
+
+{% block content %}
+<div class="admin-card watch-history-wrapper">
+
+  <h2 class="watch-title">▶ Watch Activity</h2>
+
+  <div class="watch-history-list">
+    {% for h in history %}
+      <div class="watch-history-item">
+        <div class="movie-info">
+          🎬 <span class="movie-name">{{ h.movie_title }}</span>
+        </div>
+
+        <div class="user-info">
+          👤 User ID {{ h.user_id }}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="back-wrapper">
+    <a href="{{ url_for('admin_dashboard') }}" class="back-btn">← Back</a>
+  </div>
+
+</div>
+{% endblock %}

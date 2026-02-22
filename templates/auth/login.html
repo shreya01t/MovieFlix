@@ -1,0 +1,84 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+</head>
+<body>
+
+<div class="auth-box">
+    <h2>MovieFlix</h2>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <button type="submit">Sign In</button>
+    </form>
+
+    <p>Don't have an account?
+        <a href="{{ url_for('signup') }}">Sign up</a>
+    </p>
+    <a href="{{ url_for('home') }}" class="home-link">← Back to Home</a>
+
+</div>
+
+</body>
+</html> -->
+<div class="login-page">
+
+  {% if error %}
+    <div class="error-outside">
+      {{ error }}
+    </div>
+  {% endif %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login • MovieFlix</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+<div class="login-wrapper">
+
+    <div class="login-card">
+
+        <h1 class="logo">MovieFlix</h1>
+
+        <form method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+
+            <button type="submit">Log in</button>
+        </form>
+
+        <div class="or-divider">
+            <span></span>
+            <p>OR</p>
+            <span></span>
+        </div>
+
+        <div class="forgot">
+           <a href="{{ url_for('forgot_password') }}" class="auth-link">
+    Forgot password?
+</a>
+
+        </div>
+
+    </div>
+
+    <div class="signup-card">
+        <p>
+            Don't have an account?
+            <a href="{{ url_for('signup') }}">Sign up</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
+

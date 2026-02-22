@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Users</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login_users.css') }}">
+</head>
+
+<body>
+
+<div class="login-users-container">
+    <h2>👤 Logged In Users</h2>
+
+    {% if users %}
+        <table>
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Username</th>
+                    <th>Last Login Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for user in users %}
+                <tr>
+                    <td>{{ user.id }}</td>
+                    <td>{{ user.username }}</td>
+                    <td>
+    {{ utc_to_ist(user.last_login).strftime('%d %b %Y, %I:%M %p') }}
+</td>
+
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p class="empty">No users logged in yet</p>
+    {% endif %}
+
+    <a href="/admin/dashboard" class="back-link">← Back</a>
+</div>
+
+</body>
+</html>

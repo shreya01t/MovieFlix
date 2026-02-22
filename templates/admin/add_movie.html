@@ -1,0 +1,23 @@
+{% extends "admin/base_admin.html" %}
+
+{% block content %}
+<div class="admin-form-container">
+  <h2>➕ Add New Movie</h2>
+
+  <form method="POST" class="admin-form">
+    <input type="text" name="title" placeholder="Movie Title" required>
+    <textarea name="overview" placeholder="Movie Overview" required></textarea>
+
+    <input type="text" name="genre" placeholder="Genre" required>
+    <input type="text" name="image" placeholder="Poster Image (e.g. kgf_2.jpg)" required>
+
+    <input type="number" step="0.1" name="rating" placeholder="Rating (0–10)" required>
+    <input type="date" name="release_date" required>
+
+    <input type="text" name="trailer_id" placeholder="YouTube Trailer ID" required>
+
+    <button type="submit">Add Movie</button>
+  </form>
+</div>
+{% endblock %}
+

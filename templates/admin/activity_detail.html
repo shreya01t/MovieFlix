@@ -1,0 +1,14 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<h1>📊 Activity Detail</h1>
+
+<div class="activity-card">
+  <p><strong>Action:</strong> {{ activity.action }}</p>
+  <p><strong>Description:</strong> {{ activity.description }}</p>
+  <p><strong>Date:</strong> {{ activity.created_at }}</p>
+</div>
+
+<a href="{{ url_for('admin_activity') }}">⬅ Back to Activity</a>
+
+{% endblock %}

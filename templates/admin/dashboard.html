@@ -1,0 +1,73 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<h1 class="page-title"> Admin Dashboard</h1>
+
+<div class="admin-cards-grid">
+
+  <!-- ROW 1 -->
+  <a href="{{ url_for('admin_login_users') }}" class="admin-card link-card">
+    <h4>Login Users</h4>
+    <p>Active Sessions</p>
+  </a>
+
+  <a href="{{ url_for('admin_movies') }}" class="admin-card link-card">
+    <h4>Movies</h4>
+    <p>All Movies</p>
+  </a>
+
+  <a href="{{ url_for('admin_views') }}" class="admin-card link-card">
+    <h4>Views</h4>
+    <p>All Activity</p>
+  </a>
+
+  <!-- ROW 2 -->
+  <a href="{{ url_for('admin_add_movie') }}" class="admin-card link-card">
+    <h4>Add Movie</h4>
+    <p>New</p>
+  </a>
+
+  <a href="{{ url_for('admin_watch_history') }}" class="admin-card link-card">
+    <h4>Watch History</h4>
+    <p>Logs</p>
+  </a>
+
+  <a href="{{ url_for('most_watched_movies') }}" class="admin-card link-card">
+    <h4>Most Watch Movie</h4>
+    <p>Chart</p>
+  </a>
+
+</div>
+
+<!-- ABOUT -->
+<div class="about-card-wrapper">
+  <a href="{{ url_for('admin_about') }}" class="admin-card link-card about-card">
+    <h4>About Us</h4>
+    <p>Project Details</p>
+  </a>
+</div>
+
+
+
+
+
+
+<!-- <h2>🆕 Recent Users</h2>
+<div class="list-box">
+  {% for u in recent_users %}
+    <div class="list-item">{{ u.username }}</div>
+  {% endfor %}
+</div>
+
+<h2>📺 Recent Watch Activity</h2>
+<div class="list-box">
+  {% for h in recent_history %}
+    <div class="list-item">
+      {{ h.movie_title }} (User ID: {{ h.user_id }})
+    </div>
+  {% endfor %}
+</div> -->
+
+<!-- <a href="{{ url_for('logout') }}" class="logout-btn">Logout</a> -->
+
+{% endblock %}

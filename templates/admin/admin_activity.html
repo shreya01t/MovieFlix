@@ -1,0 +1,52 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<!-- PAGE HEADER -->
+<div class="activity-header">
+  <h1>📊 Admin Activity Log</h1>
+  <p>Track all actions performed by admin</p>
+</div>
+
+<div class="activity-center">
+
+  <a href="{{ url_for('admin_login_activity') }}" class="activity-card-link">
+    <div class="activity-card">
+      <div class="activity-icon">🔐</div>
+      <div class="activity-text">
+        <p class="activity-label">Admin Logged In</p>
+        <h2>Details</h2>
+      </div>
+    </div>
+  </a>
+
+  <a href="{{ url_for('admin_movie_activity') }}" class="activity-card-link">
+    <div class="activity-card">
+      <div class="activity-icon">🎬</div>
+      <div class="activity-text">
+        <p class="activity-label">Movie Added</p>
+        <h2>Details</h2>
+      </div>
+    </div>
+  </a>
+
+  <a href="{{ url_for('admin_deleted_users_activity') }}" class="activity-card-link">
+    <div class="activity-card">
+      <div class="activity-icon">🗑️</div>
+      <div class="activity-text">
+        <p class="activity-label">User Deleted</p>
+        <h2>Details</h2>
+      </div>
+    </div>
+  </a>
+
+</div>
+<!-- BACK BUTTON -->
+<div class="back-link-wrapper">
+  <a href="{{ url_for('admin_dashboard') }}" class="back-link">
+    ← Back to Dashboard
+  </a>
+</div>
+
+{% endblock %}
+
+

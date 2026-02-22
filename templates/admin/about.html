@@ -1,0 +1,108 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<div class="project-wrapper">
+
+  <!-- HEADER -->
+  <section class="project-header">
+    <h2>🎬 Movie Recommender – Project Details</h2>
+    <p>Learn more about the Movie Recommendation System and its complete functionality</p>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="project-card full-width">
+    <h3>📌 Project Overview</h3>
+    <p>
+      The Movie Recommender System is a full-stack web application designed to provide intelligent movie recommendations based on genres, ratings, popularity, and user interactions.
+      The system supports dynamic movie categorization, detailed movie pages, and secure user authentication.
+      An admin dashboard is included to manage movies, monitor user activity, and analyze watch history.
+      The application integrates an AI-powered chatbot using a secure external API key to process user queries in real time.
+      Users can interact with the chatbot through natural language to receive movie suggestions and information.
+      The system ensures efficient data handling through a modular and scalable architecture.
+      This project demonstrates the practical implementation of web technologies combined with artificial intelligence.
+    </p>
+  </section>
+
+  <!-- GRID SECTIONS -->
+  <section class="project-grid">
+
+    <div class="project-card">
+      <h3>⭐ Key Features</h3>
+      <ul>
+        <li>User Login & Authentication</li>
+        <li>Trending, Comedy, Thriller, Suspense & Horror Sections</li>
+        <li>AI-powered chatbot for movie-related queries</li>
+        <li>Chatbot integrated using secure API key</li>
+        <li>Natural language interaction for recommendations</li>
+        <li>Auto-scrolling movie rows</li>
+        <li>Dynamic movie detail pages</li>
+        <li>Search movies by title</li>
+        <li>Admin dashboard with movie management</li>
+        <li>User watch history & analytics</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>🛠 Technical Architecture</h3>
+      <p>
+        The system follows a modular architecture where the frontend, backend, and data
+        processing layers work together to deliver a smooth movie recommendation experience.
+        The Movie Recommendation System follows a modular, layered architecture that separates responsibilities across different 
+        components to ensure scalability, maintainability, security, and performance.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>⚙ Core Technologies</h3>
+      <ul>
+        <li><b>Python (Flask)</b> – Backend server and routing</li>
+        <li><b>HTML, CSS, JavaScript</b> – Frontend UI</li>
+        <li><b>Pandas</b> – Movie data processing</li>
+        <li><b>CSV Dataset</b> – Movie storage</li>
+        <li><b>Flask-Login</b> – Authentication system</li>
+        <li><b>AI Language Model API</b> – Chatbot intelligence</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>🤖 AI Chatbot Integration</h3>
+      <p>
+        The chatbot allows users to interact using natural language and receive intelligent
+        movie suggestions via a secure external API.The chatbot improves user engagement, personalization, and ease of use, 
+        making the platform more user-friendly and interactive.
+        The chatbot acts as a virtual movie assistant. Provide movie descriptions, cast info, and trailers
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>🔄 Movie Recommendation Flow</h3>
+      <ol>
+        <li>User logs in</li>
+        <li>Movies loaded from dataset</li>
+        <li>Genre categorization</li>
+        <li>Trending movies displayed</li>
+        <li>User selects movie</li>
+        <li>Details page rendered</li>
+        <li>Watch history stored</li>
+      </ol>
+    </div>
+
+    <div class="project-card">
+      <h3>🚀 Future Roadmap</h3>
+      <ul>
+        <li>AI-based personalized recommendations</li>
+        <li>TMDB API integration</li>
+        <li>Advanced chatbot memory</li>
+        <li>Voice-based chatbot</li>
+        <li>User reviews & ratings</li>
+        <li>Cloud deployment</li>
+      </ul>
+    </div>
+<div class="back-wrapper">
+    <a href="{{ url_for('admin_dashboard') }}" class="back-btn">← Back</a>
+  </div>
+  </section>
+
+</div>
+
+{% endblock %}

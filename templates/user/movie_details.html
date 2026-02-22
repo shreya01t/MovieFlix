@@ -1,0 +1,55 @@
+{% extends "user/base.html" %}
+
+{% block content %}
+
+<div class="movie-detail-page">
+
+  <div class="movie-detail-card">
+
+    <!-- LEFT: POSTER -->
+    <div class="movie-poster">
+      <img src="{{ url_for('static', filename='images/movies/' ~ movie.image) }}">
+    </div>
+
+    <!-- RIGHT: DETAILS -->
+    <div class="movie-info">
+
+      <h1>{{ movie.title }}</h1>
+
+      <div class="movie-meta">
+        <span>📅 {{ movie.release_date }}</span>
+        <span>🎭 {{ movie.genre }}</span>
+        <span class="movie-rating">⭐ {{ movie.rating }}</span>
+      </div>
+
+      <p class="movie-overview">
+        {{ movie.overview }}
+      </p>
+
+      <div class="movie-actions">
+    <a href="https://www.youtube.com/watch?v={{ movie.trailer_id }}"
+       target="_blank"
+       class="trailer-btn">
+       ▶ Watch Trailer
+    </a>
+    <a href="{{ url_for('watch_movie', movie_title=movie.title) }}"
+   class="watch-btn">
+   ▶ Watch Movie
+</a>
+
+
+    <a href="{{ url_for('home') }}" class="back-btn">
+        ← Back
+    </a>
+</div>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}
+
+

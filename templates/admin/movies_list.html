@@ -1,0 +1,13 @@
+{% extends "admin/base_admin.html" %}
+{% block content %}
+
+<h1>🎬 Added Movies</h1>
+
+{% for movie in movies %}
+<div class="activity-card">
+  <h3>{{ movie.title }}</h3>
+  <p>Added on {{ movie.created_at.strftime('%d %b %Y • %I:%M %p') }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}
